@@ -9,8 +9,8 @@ jobs:
   runs-on:windows-latest
 
 
-steps:
- - name: File Hanadling Demo
+  steps:
+  -name: File Hanadling Demo
    shell: cmd
    run:
      echo Hello , World!
@@ -19,4 +19,14 @@ steps:
      type data.txt
      echo how are you. >>data.txt
      type data.txt
+
+  Linux-Test:
+   runs-on: ubuntu-latest
+   
+   steps:
+    -name: Linux Demo Output
+     run:
+     echo output from Linux
+     echo This is Ubuntu
+  
 
